@@ -1,0 +1,15 @@
+{
+  "name": "course-slides-pro",
+  "description": "Marketplace for the course-slides-pro skill plugin.",
+  "owner": {
+    "name": "aleemont",
+    "url": "https://github.com/aleemont1"
+  },
+  "plugins": [
+    {
+      "name": "course-slides-pro",
+      "source": "./",
+      "description": "Design, audit, and refactor professional course slides and slidedocs."
+    }
+  ]
+}
